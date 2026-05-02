@@ -1,0 +1,7 @@
+To Do Commands:
+
+npx kill-port 9000
+
+npm run clean
+
+$env:NODE_OPTIONS = "--openssl-legacy-provider"; npm run build; npm run serve

@@ -29,7 +29,7 @@ const StyledLoader = styled.div`
       margin: 0 auto;
       fill: none;
       user-select: none;
-      #B {
+      #MK {
         opacity: 0;
       }
     }
@@ -53,8 +53,8 @@ const Loader = ({ finishLoading }) => {
         strokeDashoffset: [anime.setDashoffset, 0],
       })
       .add({
-        targets: '#logo #B',
-        duration: 700,
+        targets: '#logo #MK',
+        duration: 800,
         easing: 'easeInOutQuart',
         opacity: 1,
       })
